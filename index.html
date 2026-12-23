@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>광주영천교회 스마트주보</title>
+<meta property="og:title" content="광주영천교회 스마트주보">
+<meta property="og:description" content="이번 주 예배 순서와 말씀, 교회 소식">
+<style>body{font:17px/1.7 sans-serif;text-align:center;padding:48px 20px;word-break:keep-all}a{display:inline-block;margin-top:16px;padding:12px 24px;border-radius:10px;background:#e8630f;color:#fff;text-decoration:none}</style>
+</head>
+<body>
+<h1>광주영천교회 스마트주보</h1>
+<p id="msg">주보를 준비하고 있습니다.</p>
+<a id="go" hidden>주보 열기</a>
+<script>
+// 스마트주보 웹 앱 주소(…/exec)를 따옴표 안에 넣으면 그리로 넘어갑니다
+var TARGET = '';
+if (TARGET) {
+  var a = document.getElementById('go');
+  a.href = TARGET; a.hidden = false;
+  document.getElementById('msg').textContent = '주보를 여는 중입니다.';
+  location.replace(TARGET);
+}
+</script>
+</body>
+</html>
